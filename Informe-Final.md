@@ -1,8 +1,8 @@
-**# 1. Introducción**
+**1. Introducción**
 
 Este proyecto desarrolla una aplicación de Inteligencia Artificial orientada al análisis y predicción de la calidad del vino utilizando herramientas de software libre. Se emplearon técnicas de análisis de datos, visualización y aprendizaje automático para explorar la información contenida en un conjunto de datos real.
 
-**# 2. Marco Teórico**
+**2. Marco Teórico**
 
 **Pandas**
 Pandas es una biblioteca de Python utilizada para la manipulación y análisis de datos mediante estructuras como DataFrames.
